@@ -32,11 +32,11 @@ class FirstAidController
         Rule::date()->after(today()->subYears(3)),
       ],
       'additional' => ['string', 'nullable'],
-      'h-captcha-response' => ['required', 'hcaptcha'],
+      'h-captcha-response' => ['required', 'captcha'],
     ];
 
     $messages = [
-      'hcaptcha' => 'You need to confirm you\'re a human',
+      'h-captcha-response' => 'You need to confirm you\'re a human',
     ];
 
     $names = [

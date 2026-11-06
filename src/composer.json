@@ -7,12 +7,12 @@
   ],
   "license": "MIT",
   "require": {
+    "buzz/laravel-h-captcha": "1.*",
     "google/apiclient": "^2.10",
     "laravel/framework": "^13.0",
     "laravel/tinker": "^3.0",
     "marvinlabs/laravel-discord-logger": "^1.4.3",
-    "sopamo/laravel-filepond": "^1.5",
-    "teampanfu/laravel-hcaptcha": "^1.1"
+    "sopamo/laravel-filepond": "^1.5"
   },
   "require-dev": {
     "fakerphp/faker": "^1.23",
