@@ -32,11 +32,11 @@ class AccidentReportingController
       'details' => ['required'],
       'treatment' => ['nullable'],
       'further_reporting' => ['nullable', 'boolean'],
-      'h-captcha-response' => ['required', 'hcaptcha'],
+      'h-captcha-response' => ['required', 'captcha'],
     ];
 
     $messages = [
-      'hcaptcha' => 'You need to confirm you\'re a human',
+      'h-captcha-response' => 'You need to confirm you\'re a human',
     ];
 
     $names = [

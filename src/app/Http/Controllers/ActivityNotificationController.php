@@ -41,11 +41,11 @@ class ActivityNotificationController
       'uploads' => ['required'],
       'intouch' => ['required'],
       'team_leader_email' => ['required', 'email'],
-      'h-captcha-response' => ['required', 'hcaptcha'],
+      'h-captcha-response' => ['required', 'captcha'],
     ];
 
     $messages = [
-      'hcaptcha' => 'You need to confirm you\'re a human',
+      'h-captcha-response' => 'You need to confirm you\'re a human',
     ];
 
     $names = [

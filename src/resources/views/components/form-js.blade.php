@@ -6,7 +6,6 @@
   </script>
 @endpush
 @push('body-additional')
-  {!! HCaptcha::script() !!}
   <script src="{{ asset('static/filepond-plugin-file-validate-size.js') }}"></script>
   <script src="{{ asset('static/filepond-plugin-file-validate-type.js') }}"></script>
   <script src="{{ asset('static/filepond.min.js') }}"></script>

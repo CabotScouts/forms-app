@@ -145,7 +145,7 @@
       <div class="col mb-2">
         <div class="card">
           <div class="card-body">
-            {!! HCaptcha::display() !!}
+            {!! Captcha::display() !!}
 
             @csrf
 
