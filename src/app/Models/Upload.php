@@ -46,8 +46,9 @@ class Upload extends Model
                 $temppath = $filepond->getPathFromServerId($sid);
                 if(Storage::exists($temppath)) {
                     $file = basename($temppath);
+                    $extension = pathinfo($file)["extension"] ?? false;
                     $uuid = Str::uuid()->toString();
-                    $path = sprintf("uploads/%s_%s", $uuid, $file);
+                    $path = ($extension != false) ? sprintf("uploads/%s.%s", $uuid, $extension) : sprintf("uploads/%s", $uuid);
                     $fullpath = sprintf("public/%s", $path);
                     Storage::move($temppath, $fullpath);
                     $uploads[] = Upload::create(['name' => $file, 'path' => $path]);
